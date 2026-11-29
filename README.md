@@ -1,4 +1,4 @@
-# Imperial-BioHack-Helius-Track
+# Imperial-BioHack-Helical-Track
 # BioHack IBD target ranking: final submission (v6.5)
 
 Imperial Bio Hack, Helical Track, supported by Claude.
